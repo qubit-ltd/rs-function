@@ -55,8 +55,6 @@ dependencies = [
 [[package]]
 name = "qubit-function"
 version = "0.18.7"
-source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "7227ce653698731c28e1f13cb783286ef0320e3ae9ecf157061d7e007bea0be2"
 dependencies = [
  "parking_lot",
 ]
