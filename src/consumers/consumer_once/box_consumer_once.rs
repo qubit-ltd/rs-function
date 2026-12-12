@@ -106,9 +106,4 @@ impl_consumer_debug_display!(BoxConsumerOnce<T>);
 // ============================================================================
 
 // Implement ConsumerOnce for all FnOnce(&T) using macro
-impl_closure_once_trait!(
-    ConsumerOnce<T>,
-    accept,
-    BoxConsumerOnce,
-    FnOnce(value: &T)
-);
+impl_closure_once_trait!(ConsumerOnce<T>, accept, BoxConsumerOnce, FnOnce(value: &T));

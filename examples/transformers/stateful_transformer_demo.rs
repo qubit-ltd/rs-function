@@ -191,7 +191,8 @@ fn main() {
     assert_eq!(result, 5);
     println!("  BoxStatefulTransformer->BoxTransformerOnce: {result}");
 
-    // Cloning an RcStatefulTransformer still shares its state with the original.
+    // Cloning an RcStatefulTransformer still shares its state with the
+    // original.
     let mut counter = 0;
     let rc_mapper = RcStatefulTransformer::new(move |x: i32| {
         counter += 1;

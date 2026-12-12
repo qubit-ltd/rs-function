@@ -140,9 +140,4 @@ impl_mutator_debug_display!(BoxMutatorOnce<T>);
 // ============================================================================
 
 // Implement MutatorOnce for all FnOnce(&mut T) using macro
-impl_closure_once_trait!(
-    MutatorOnce<T>,
-    apply,
-    BoxMutatorOnce,
-    FnOnce(value: &mut T)
-);
+impl_closure_once_trait!(MutatorOnce<T>, apply, BoxMutatorOnce, FnOnce(value: &mut T));

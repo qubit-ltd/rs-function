@@ -3,7 +3,7 @@
 [![Rust CI](https://github.com/qubit-ltd/rs-function/actions/workflows/ci.yml/badge.svg)](https://github.com/qubit-ltd/rs-function/actions/workflows/ci.yml)
 [![Coverage](https://img.shields.io/endpoint?url=https://qubit-ltd.github.io/rs-function/coverage-badge.json)](https://qubit-ltd.github.io/rs-function/coverage/)
 [![Crates.io](https://img.shields.io/crates/v/qubit-function.svg?color=blue)](https://crates.io/crates/qubit-function)
-[![Rust](https://img.shields.io/badge/rust-1.94+-blue.svg?logo=rust)](https://www.rust-lang.org)
+[![Rust](https://img.shields.io/badge/rust-1.100.1+-blue.svg?logo=rust)](https://www.rust-lang.org)
 [![License](https://img.shields.io/badge/license-Apache%202.0-blue.svg)](LICENSE)
 [![English Document](https://img.shields.io/badge/Document-English-blue.svg)](README.md)
 
@@ -42,14 +42,14 @@ Cargo feature 明确划分可选 API 和依赖成本：`rc` 启用单线程共�
 
 ```toml
 [dependencies]
-qubit-function = "0.18"
+qubit-function = "0.19"
 ```
 
 如需启用下文示例使用的全部可选 API：
 
 ```toml
 [dependencies]
-qubit-function = { version = "0.18", features = ["full"] }
+qubit-function = { version = "0.19", features = ["full"] }
 ```
 
 除非特别说明，下文示例均假定已启用 `full` feature。

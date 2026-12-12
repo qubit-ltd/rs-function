@@ -1,13 +1,12 @@
 [package]
 name = "qubit-function"
-version = "0.18.8"
+version = "0.19.0"
 edition = "2024"
-rust-version = "1.94"
+rust-version = "1.100.1"
 authors = ["Haixing Hu <starfish.hu@gmail.com>"]
 license = "Apache-2.0"
 repository = "https://github.com/qubit-ltd/rs-function"
 description = "Functional programming traits and Box/Rc/Arc adapters for Rust, inspired by Java functional interfaces"
-homepage = "https://github.com/qubit-ltd/rs-function"
 documentation = "https://docs.rs/qubit-function"
 readme = "README.md"
 keywords = ["functional", "predicate", "function", "consumer", "supplier"]

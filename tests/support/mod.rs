@@ -55,8 +55,9 @@ pub(super) fn compile_consumer(features: &[&str], source: &str) -> Output {
     } else {
         normalized_features.join("-")
     };
-    // Keep this rebuildable cache under the checkout; unlike the fixture source,
-    // it is intentionally persistent and is not removed when a test process exits.
+    // Keep this rebuildable cache under the checkout; unlike the fixture
+    // source, it is intentionally persistent and is not removed when a test
+    // process exits.
     let target_dir = Path::new(env!("CARGO_MANIFEST_DIR"))
         .join("target")
         .join("compile-contract")
@@ -66,7 +67,7 @@ pub(super) fn compile_consumer(features: &[&str], source: &str) -> Output {
     let mut command = Command::new("cargo");
     command
         .args([
-            "+1.94.0",
+            "+1.100.1",
             "check",
             "--offline",
             "--locked",
@@ -83,7 +84,7 @@ pub(super) fn compile_consumer(features: &[&str], source: &str) -> Output {
     let output = command
         .current_dir(&project_root)
         .output()
-        .expect("compile-contract infrastructure: failed to invoke cargo +1.94.0");
+        .expect("compile-contract infrastructure: failed to invoke cargo +1.100.1");
     assert_no_infrastructure_failure(&output);
     output
 }
@@ -143,7 +144,7 @@ fn assert_no_infrastructure_failure(output: &Output) {
         "lock file needs to be updated",
         "lock file `",
         "is not installed",
-        "toolchain '1.94.0'",
+        "toolchain '1.100.1'",
         "could not find requested toolchain",
     ];
     if infrastructure_markers.iter().any(|marker| diagnostics.contains(marker)) {
